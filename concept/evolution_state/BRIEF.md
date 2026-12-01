@@ -1,6 +1,6 @@
 # Perpetual Frontier Brief
 
-_Cycle: 2026-11-24 · Records: 128 · External signals: 48_
+_Cycle: 2026-12-01 · Records: 128 · External signals: 48_
 
 ## Constitutional status
 The evolution laboratory generated observations and proposals only. It did not alter scripts, frontier truth, render requests, or permanent ethos rules.
@@ -23,12 +23,12 @@ The evolution laboratory generated observations and proposals only. It did not a
   Control: Keep the current champion value for reflection. Treatment: Change only reflection using the challenger condition.
 
 ## Wild frontier proposals
-- **Circulation: prediction × threshold** — What if circulation is already happening inside the way you experience prediction & the constructed 'now'?
-  Fidelity: metaphor. Invitation: Where might circulation be shaping what you call 'prediction' or 'threshold' right now?
-- **Overreaction To Harmless Signal: memory × prediction** — What if overreaction to harmless signal is already happening inside the way you experience memory as construction, not recording?
-  Fidelity: metaphor. Invitation: Where might overreaction to harmless signal be shaping what you call 'memory' or 'prediction' right now?
-- **Observer Inside The System: grounding × emotion** — What if observer inside the system is already happening inside the way you experience the ordinary / return to the body?
-  Fidelity: metaphor. Invitation: Where might observer inside the system be shaping what you call 'grounding' or 'emotion' right now?
+- **Keystone Effects: attention × memory** — What if keystone effects is already happening inside the way you experience attention as the instrument?
+  Fidelity: metaphor. Invitation: Where might keystone effects be shaping what you call 'attention' or 'memory' right now?
+- **Exaptation: machine × threshold** — What if exaptation is already happening inside the way you experience mind as machine / rendering engine?
+  Fidelity: metaphor. Invitation: Where might exaptation be shaping what you call 'machine' or 'threshold' right now?
+- **Load Paths: belief × prediction** — What if load paths is already happening inside the way you experience belief analysis / how you know?
+  Fidelity: metaphor. Invitation: Where might load paths be shaping what you call 'belief' or 'prediction' right now?
 
 ## Unknown unknowns
 - This video fits no declared pillar or frontier concept; is the map missing a dimension?
@@ -38,9 +38,10 @@ The evolution laboratory generated observations and proposals only. It did not a
 - This video fits no declared pillar or frontier concept; is the map missing a dimension?
 
 ## Rule review
-- `stock_first_fragile_contact` → **retest** (effective confidence 0.5459)
-- `hook_immediate_plunge` → **retire_candidate** (effective confidence 0.1313)
-- `generated_human_ratio` → **retest** (effective confidence 0.342)
+- `visual_one_subject_one_action_one_anomaly` → **retest** (effective confidence 0.5434)
+- `stock_first_fragile_contact` → **retest** (effective confidence 0.5314)
+- `hook_immediate_plunge` → **retire_candidate** (effective confidence 0.1211)
+- `generated_human_ratio` → **retest** (effective confidence 0.3285)
 
 ## Human gate
 Nothing in this brief is a command. The next act is a choice: which uncertainty is worth spending a real video to examine?
