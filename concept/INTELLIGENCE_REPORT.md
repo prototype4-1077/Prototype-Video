@@ -1,6 +1,6 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-02T02:46:53.511900+00:00
+Generated: 2026-12-02T10:58:06.771752+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
@@ -44,14 +44,14 @@ James selects the concept and approves the script. Recommendations never start a
 
 ## Research signals awaiting review
 
-- [ForecastBench-Sim: Forecasting Simulated Worlds](https://arxiv.org/abs/2611.35160) — unverified reference; verify the primary source before use.
-- [Comfy-Org/ComfyUI: v0.42.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.0) — unverified reference; verify the primary source before use.
+- [Comfy-Org/ComfyUI: v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.43.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.43.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.44.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — unverified reference; verify the primary source before use.
+- [A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering](https://arxiv.org/abs/2612.00095) — unverified reference; verify the primary source before use.
+- [Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics](https://arxiv.org/abs/2612.00004) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.42.1](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.1) — unverified reference; verify the primary source before use.
-- [Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search](https://arxiv.org/abs/2611.35941) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
