@@ -1,13 +1,13 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-05T21:20:27.382554+00:00
+Generated: 2026-12-06T15:44:28.085701+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
 
 ## What to make next
 No fresh, dated retention evidence is eligible. Use editorial judgment and frontier exploration; do not infer poor performance from missing data.
-- Editorial exploration: **Doing Bends Time** [emerging]. Hook: The clock runs differently when you're the one pressing the button. This is a frontier rotation, not a predicted audience winner.
+- Editorial exploration: **The Center That Isn't There** [emerging]. Hook: Search your head for the one who's in charge. Notice you can't find the address. This is a frontier rotation, not a predicted audience winner.
 James selects the concept and approves the script. Recommendations never start a render or publish a video.
 
 ## Measurement inventory

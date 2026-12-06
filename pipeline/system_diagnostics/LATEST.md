@@ -1,6 +1,6 @@
 # System Diagnostic
 
-Generated: 2026-12-05T21:20:27+00:00
+Generated: 2026-12-06T15:44:28+00:00
 
 Findings: 22 — priorities {"high": 4, "low": 2, "medium": 16}
 
