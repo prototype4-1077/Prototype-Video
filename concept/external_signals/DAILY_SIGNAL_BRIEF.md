@@ -1,6 +1,6 @@
 # External Signal Radar
 
-Generated: 2026-12-08T02:13:43+00:00
+Generated: 2026-12-08T23:36:39+00:00
 
 > External attention is a signal, never authority. Every item is unverified
 > until reviewed for evidence, autonomy, sequence, and channel fit.
@@ -9,14 +9,14 @@ Agent Reach health: **not_installed**
 
 ## Unclustered
 
+- **[A Group-Theoretic Perspective on Neural Path Integration](https://arxiv.org/abs/2612.09372)** — rss (score 0). arXiv:2612.09372v1 Announce Type: new Abstract: We develop a group-theoretic framework predicting that the neural representations supporting path integration reflect the mathematical structure of the space being navigated. Path integration is the process through which an animal e
+- **[A shape overlap rule that predicts fly wiring also lets networks learn](https://arxiv.org/abs/2612.09229)** — rss (score 0). arXiv:2612.09229v1 Announce Type: new Abstract: Neurons form synapses only where their branches meet (Peters' rule), but contact does not guarantee connection. How little of a neuron's shape suffices to predict its partners, and whether shape alone could hold what a circuit learn
+- **[Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale](https://arxiv.org/abs/2612.08227)** — rss (score 0). arXiv:2612.08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a
+- **[Answer Set Programs with Intensional Functions and Aggregates](https://arxiv.org/abs/2612.08207)** — rss (score 0). arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework to define an extension of ASP where users can define their o
 - **[Breakthrough/PySceneDetect: PySceneDetect v0.6.7](https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.6.7-release)** — github_release (score 0). ### Release Notes Fixes issues with importing EDL files into DaVinci Resolve and other editors, update ffmpeg. ### Changelog - [bugfix] Fix `save-edl` end timestamp being too short by 1 frame [#516](https://github.com/Breakthrough/PySceneDetect/issues/516) - [general] Updates to 
 - **[Breakthrough/PySceneDetect: PySceneDetect v0.7](https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.7-release)** — github_release (score 0). ## Release Notes PySceneDetect 0.7 is a **major breaking release** which overhauls how timestamps are handled. This allows PySceneDetect to properly process variable framerate (VFR) videos. A significant amount of technical debt has been addressed, including removal of deprecated
 - **[Breakthrough/PySceneDetect: PySceneDetect v0.7.1](https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.7.1)** — github_release (score 0). ## Release Notes PySceneDetect 0.7.1 adds support for concatenating multiple videos, along with several stability and robustness fixes for the PyAV and OpenCV backends. ## CLI Changes - [feature] `split-video` has a new `--expand` flag: when scenes are detected within a time wind
 - **[Breakthrough/PySceneDetect: PySceneDetect v0.7.2](https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.7.2)** — github_release (score 0). ## Release Notes PySceneDetect 0.7.2 ships improved defaults for the histogram and perceptual hash detectors, adds PyAV 19 support, and fixes several timing and output bugs. **Default output of `detect-hist` and `detect-hash` will change in this release due to improved default va
-- **[Breakthrough/PySceneDetect: PySceneDetect v0.7.3](https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.7.3)** — github_release (score 0). PySceneDetect 0.7.3 adds scene-length based image export to `save-images`, a `close()` method and context manager support for `VideoStream`, and fixes several timing bugs: PyAV frame timing for videos without presentation timestamps, `save-edl` timecode drift at NTSC frame rates,
-- **[Breakthrough/PySceneDetect: PySceneDetect v0.7.4](https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.7.4)** — github_release (score 0). PySceneDetect 0.7.4 adds chapter export via `save-chapters`, piped video input via `--stdin`, `StatsManager.to_dict()`, and PEP 561 `py.typed` typing support. It also fixes CLI validation and exit codes, config file encoding, the `detect-threshold` fade bias, extra spaces in `spl
-- **[Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern](https://arxiv.org/abs/2612.07920)** — rss (score 0). arXiv:2612.07920v1 Announce Type: new Abstract: A leaky integrate-and-fire neuron with spike-timing-dependent plasticity (STDP) learns to detect a spike pattern hidden in Poisson activity. A population of such neurons could divide a longer pattern among its members, but neurons t
-- **[Graph-based analysis of inflammatory profiles in New Onset Refractory Status Epilepticus (NORSE)](https://arxiv.org/abs/2606.24351)** — rss (score 0). arXiv:2606.24351v2 Announce Type: replace Abstract: Background and Objectives: Cryptogenic new-onset refractory status epilepticus (cNORSE) represents one of the most severe forms of status epilepticus, occurring in patients without prior neurological disease, and remaining of un
 
 ## Render Intelligence
 
@@ -33,11 +33,7 @@ Agent Reach health: **not_installed**
 
 ## Memory Time
 
-- **[Meditation Induced Modulation of Functional Connectivity](https://arxiv.org/abs/2612.06460)** — rss (score 1). arXiv:2612.06460v1 Announce Type: new Abstract: Focused attention meditation (FAM) is both a sustained cognitive task and a therapeutic tool, yet how training changes large-scale brain coordination is not well understood. We study how six weeks of Japa meditation training with tw
-
-## Self Identity
-
-- **[SWO: Structured Workflow Optimization for Self-Improving AI Agents](https://arxiv.org/abs/2612.06334)** — rss (score 1). arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe
+- **[Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory](https://arxiv.org/abs/2612.08577)** — rss (score 2). arXiv:2612.08577v1 Announce Type: new Abstract: When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not
 
 ## Editorial handoff
 
