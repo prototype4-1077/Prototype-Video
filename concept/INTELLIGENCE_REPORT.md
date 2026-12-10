@@ -1,13 +1,13 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-09T21:11:07.568248+00:00
+Generated: 2026-12-10T03:15:57.778209+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
 
 ## What to make next
 No fresh, dated retention evidence is eligible. Use editorial judgment and frontier exploration; do not infer poor performance from missing data.
-- Editorial exploration: **You Argue With a Model** [emerging]. Hook: The person who made you furious last night? You were arguing with your simulation of them. This is a frontier rotation, not a predicted audience winner.
+- Editorial exploration: **The Settings Menu Behind the Trip** [emerging]. Hook: The trip doesn't add anything. It turns DOWN the filter that was always subtracting. This is a frontier rotation, not a predicted audience winner.
 James selects the concept and approves the script. Recommendations never start a render or publish a video.
 
 ## Measurement inventory
@@ -49,9 +49,9 @@ James selects the concept and approves the script. Recommendations never start a
 - [Comfy-Org/ComfyUI: v0.44.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — unverified reference; verify the primary source before use.
-- [Comfy-Org/ComfyUI: v0.42.1](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.1) — unverified reference; verify the primary source before use.
-- [Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory](https://arxiv.org/abs/2612.08577) — unverified reference; verify the primary source before use.
-- [A Group-Theoretic Perspective on Neural Path Integration](https://arxiv.org/abs/2612.09372) — unverified reference; verify the primary source before use.
+- [Comfy-Org/ComfyUI: v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — unverified reference; verify the primary source before use.
+- [Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes](https://arxiv.org/abs/2612.11765) — unverified reference; verify the primary source before use.
+- [Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
