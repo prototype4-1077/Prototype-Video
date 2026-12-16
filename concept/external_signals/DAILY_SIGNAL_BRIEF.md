@@ -1,6 +1,6 @@
 # External Signal Radar
 
-Generated: 2026-12-16T05:59:12+00:00
+Generated: 2026-12-16T21:10:57+00:00
 
 > External attention is a signal, never authority. Every item is unverified
 > until reviewed for evidence, autonomy, sequence, and channel fit.
