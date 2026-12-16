@@ -1,6 +1,6 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-16T02:24:40.732673+00:00
+Generated: 2026-12-16T05:59:27.092289+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
@@ -50,8 +50,8 @@ James selects the concept and approves the script. Recommendations never start a
 - [Comfy-Org/ComfyUI: v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — unverified reference; verify the primary source before use.
-- [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200) — unverified reference; verify the primary source before use.
-- [Decoding of visual image categories with time-domain fNIRS](https://arxiv.org/abs/2612.20661) — unverified reference; verify the primary source before use.
+- [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966) — unverified reference; verify the primary source before use.
+- [Contractible Industrial AI: Evidence and Conditional Adoption](https://arxiv.org/abs/2612.23011) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
