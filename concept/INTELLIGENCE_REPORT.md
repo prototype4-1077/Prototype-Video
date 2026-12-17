@@ -1,6 +1,6 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-17T13:16:14.685638+00:00
+Generated: 2026-12-17T17:56:59.336945+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
@@ -49,9 +49,9 @@ James selects the concept and approves the script. Recommendations never start a
 - [Comfy-Org/ComfyUI: v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — unverified reference; verify the primary source before use.
-- [Comfy-Org/ComfyUI: v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — unverified reference; verify the primary source before use.
-- [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966) — unverified reference; verify the primary source before use.
-- [Contractible Industrial AI: Evidence and Conditional Adoption](https://arxiv.org/abs/2612.23011) — unverified reference; verify the primary source before use.
+- [fMRI Emotion Recognition](https://arxiv.org/abs/2612.25214) — unverified reference; verify the primary source before use.
+- [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198) — unverified reference; verify the primary source before use.
+- [Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
