@@ -1,6 +1,6 @@
 # Perpetual Frontier Brief
 
-_Cycle: 2026-12-15 · Records: 128 · External signals: 48_
+_Cycle: 2026-12-21 · Records: 128 · External signals: 48_
 
 ## Constitutional status
 The evolution laboratory generated observations and proposals only. It did not alter scripts, frontier truth, render requests, or permanent ethos rules.
@@ -23,12 +23,12 @@ The evolution laboratory generated observations and proposals only. It did not a
   Control: Keep the current champion value for reflection. Treatment: Change only reflection using the challenger condition.
 
 ## Wild frontier proposals
-- **Stability Margins: machine × threshold** — What if stability margins is already happening inside the way you experience mind as machine / rendering engine?
-  Fidelity: metaphor. Invitation: Where might stability margins be shaping what you call 'machine' or 'threshold' right now?
-- **Symbiosis: belief × emotion** — What if symbiosis is already happening inside the way you experience belief analysis / how you know?
-  Fidelity: metaphor. Invitation: Where might symbiosis be shaping what you call 'belief' or 'emotion' right now?
-- **Rhythmic Entrainment: grounding × self** — What if rhythmic entrainment is already happening inside the way you experience the ordinary / return to the body?
-  Fidelity: metaphor. Invitation: Where might rhythmic entrainment be shaping what you call 'grounding' or 'self' right now?
+- **Keystone Effects: emotion × threshold** — What if keystone effects is already happening inside the way you experience emotion, love, and the turn?
+  Fidelity: metaphor. Invitation: Where might keystone effects be shaping what you call 'emotion' or 'threshold' right now?
+- **Rhythmic Entrainment: prediction × emotion** — What if rhythmic entrainment is already happening inside the way you experience prediction & the constructed 'now'?
+  Fidelity: metaphor. Invitation: Where might rhythmic entrainment be shaping what you call 'prediction' or 'emotion' right now?
+- **Misdirection: belief × emotion** — What if misdirection is already happening inside the way you experience belief analysis / how you know?
+  Fidelity: metaphor. Invitation: Where might misdirection be shaping what you call 'belief' or 'emotion' right now?
 
 ## Unknown unknowns
 - This video fits no declared pillar or frontier concept; is the map missing a dimension?
@@ -38,10 +38,10 @@ The evolution laboratory generated observations and proposals only. It did not a
 - This video fits no declared pillar or frontier concept; is the map missing a dimension?
 
 ## Rule review
-- `visual_one_subject_one_action_one_anomaly` → **retest** (effective confidence 0.5149)
-- `stock_first_fragile_contact` → **retest** (effective confidence 0.5035)
-- `hook_immediate_plunge` → **retire_candidate** (effective confidence 0.103)
-- `generated_human_ratio` → **retest** (effective confidence 0.3029)
+- `visual_one_subject_one_action_one_anomaly` → **retest** (effective confidence 0.5032)
+- `stock_first_fragile_contact` → **retest** (effective confidence 0.492)
+- `hook_immediate_plunge` → **retire_candidate** (effective confidence 0.0961)
+- `generated_human_ratio` → **retest** (effective confidence 0.2926)
 
 ## Human gate
 Nothing in this brief is a command. The next act is a choice: which uncertainty is worth spending a real video to examine?
