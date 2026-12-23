@@ -1,6 +1,6 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-23T13:56:03.873292+00:00
+Generated: 2026-12-23T19:05:31.296317+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
@@ -49,9 +49,9 @@ James selects the concept and approves the script. Recommendations never start a
 - [Comfy-Org/ComfyUI: v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — unverified reference; verify the primary source before use.
+- [HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709) — unverified reference; verify the primary source before use.
+- [When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation](https://arxiv.org/abs/2612.36122) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — unverified reference; verify the primary source before use.
-- [Diagnosing mean-field reductions of spiking networks with machine learning: from single-neuron fits to network forecasts](https://arxiv.org/abs/2612.33347) — unverified reference; verify the primary source before use.
-- [AI Harms: Taxonomy, Dataset and Real-World Map](https://arxiv.org/abs/2612.31466) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
