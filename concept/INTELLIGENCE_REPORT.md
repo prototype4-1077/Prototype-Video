@@ -1,6 +1,6 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-24T13:59:12.169803+00:00
+Generated: 2026-12-24T18:53:05.736892+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
@@ -45,13 +45,13 @@ James selects the concept and approves the script. Recommendations never start a
 ## Research signals awaiting review
 
 - [Comfy-Org/ComfyUI: v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) — unverified reference; verify the primary source before use.
-- [Comfy-Org/ComfyUI: v0.44.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — unverified reference; verify the primary source before use.
-- [HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709) — unverified reference; verify the primary source before use.
-- [When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation](https://arxiv.org/abs/2612.36122) — unverified reference; verify the primary source before use.
+- [Comfy-Org/ComfyUI: v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — unverified reference; verify the primary source before use.
+- [How minimal is the minimal theory of adaptive perception? Comment on "On the minimal theory of consciousness implicit in active inference" by Whyte et al](https://arxiv.org/abs/2612.37999) — unverified reference; verify the primary source before use.
+- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
