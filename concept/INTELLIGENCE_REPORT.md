@@ -1,6 +1,6 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-25T13:56:57.469753+00:00
+Generated: 2026-12-25T18:47:24.224048+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
@@ -50,8 +50,8 @@ James selects the concept and approves the script. Recommendations never start a
 - [Comfy-Org/ComfyUI: v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — unverified reference; verify the primary source before use.
-- [How minimal is the minimal theory of adaptive perception? Comment on "On the minimal theory of consciousness implicit in active inference" by Whyte et al](https://arxiv.org/abs/2612.37999) — unverified reference; verify the primary source before use.
-- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) — unverified reference; verify the primary source before use.
+- [Emergent oscillations as a phase code for sequential memory in recurrent networks](https://arxiv.org/abs/2612.40120) — unverified reference; verify the primary source before use.
+- [Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music](https://arxiv.org/abs/2612.41333) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
