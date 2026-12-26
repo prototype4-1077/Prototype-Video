@@ -1,6 +1,6 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-26T13:16:02.341062+00:00
+Generated: 2026-12-26T17:43:24.588404+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
@@ -50,8 +50,8 @@ James selects the concept and approves the script. Recommendations never start a
 - [Comfy-Org/ComfyUI: v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — unverified reference; verify the primary source before use.
-- [Emergent oscillations as a phase code for sequential memory in recurrent networks](https://arxiv.org/abs/2612.40120) — unverified reference; verify the primary source before use.
-- [Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music](https://arxiv.org/abs/2612.41333) — unverified reference; verify the primary source before use.
+- [Breakthrough/PySceneDetect: PySceneDetect v0.6.7](https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.6.7-release) — unverified reference; verify the primary source before use.
+- [Breakthrough/PySceneDetect: PySceneDetect v0.7](https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.7-release) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
