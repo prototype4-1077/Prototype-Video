@@ -1,6 +1,6 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2026-12-30T14:27:22.342834+00:00
+Generated: 2026-12-30T19:40:35.064389+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
@@ -50,8 +50,8 @@ James selects the concept and approves the script. Recommendations never start a
 - [Comfy-Org/ComfyUI: v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — unverified reference; verify the primary source before use.
 - [Comfy-Org/ComfyUI: v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — unverified reference; verify the primary source before use.
-- [Decoding image categories with low-density EEG and fNIRS](https://arxiv.org/abs/2612.43525) — unverified reference; verify the primary source before use.
-- [The Stochastic Parrot Meets the Real Parrot: Cages, Xenopsychology, and the Problem of Recognizing Artificial Minds](https://arxiv.org/abs/2612.43579) — unverified reference; verify the primary source before use.
+- [A high-performance language neuroprosthesis using precentral gyrus activity](https://arxiv.org/abs/2612.46087) — unverified reference; verify the primary source before use.
+- [An AI-Augmented Holistic Approach to Building Maintenance](https://arxiv.org/abs/2612.45553) — unverified reference; verify the primary source before use.
 
 ## Learning coverage
 
