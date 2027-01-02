@@ -1,13 +1,13 @@
 # Concept Engine — Evidence-aware Intelligence
 
-Generated: 2027-01-01T20:54:51.833771+00:00
+Generated: 2027-01-02T13:49:52.818938+00:00
 
 Joined 23 videos; 0 eligible for current recommendations.
 Missing retention: 12; stale or undated retention: 11.
 
 ## What to make next
 No fresh, dated retention evidence is eligible. Use editorial judgment and frontier exploration; do not infer poor performance from missing data.
-- Editorial exploration: **When the Familiar Goes Alien** [established]. Hook: Say your own name thirty times. Watch it stop being yours. This is a frontier rotation, not a predicted audience winner.
+- Editorial exploration: **Not Everyone Renders the Same** [established]. Hook: Some people can't picture an apple. Some have no voice in their head. You assumed everyone was running your build. This is a frontier rotation, not a predicted audience winner.
 James selects the concept and approves the script. Recommendations never start a render or publish a video.
 
 ## Measurement inventory
